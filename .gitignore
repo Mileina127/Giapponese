@@ -1,0 +1,37 @@
+## User-specific files
+*.xcuserdatad
+*.xccheckout
+*.xcuserstate
+
+## Xcode Project-specific files
+DerivedData/
+build/
+Index/
+Logs/
+
+## Swift Package Manager
+.build/
+.swiftpm/
+
+## Dependency Managers
+# CocoaPods (se lo usi, decommenta le righe sotto)
+# Pods/
+# Podfile.lock
+
+# Carthage (se lo usi)
+Carthage/Build/
+
+## Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+## OS-specific files
+.DS_Store
+Thumbs.db
+
+## Backup files
+*.bak
+*.swp
+*~
